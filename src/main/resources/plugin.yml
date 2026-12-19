@@ -1,0 +1,8 @@
+# Paper loads Core before the Creatures bootstrap checks its API service.
+name: EpicAI-Creatures
+version: ${version}
+main: ai.epic.creatures.paper.EpicAiCreaturesPlugin
+api-version: "26.3"
+description: Checks EpicAI-Core API compatibility for planned creature behavior. Vanilla AI is unchanged.
+authors: [EpicAI]
+depend: [EpicAI-Core]
