@@ -41,12 +41,12 @@ public final class CoreContract {
     }
 
     /**
-     * Formats a version as {@code major.minor}.
+     * Formats a version as {@code major.minor}, for every line and answer that names one.
      *
      * @param version the version
      * @return its dotted text
      */
-    static String text(final ApiVersion version) {
+    public static String text(final ApiVersion version) {
         return version.major() + "." + version.minor();
     }
 }
